@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio — NF Academy</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ======= NAVBAR / NAVIGATION MENU ======= -->
+  <nav class="navbar navbar-expand-lg sticky-top" id="mainNav">
+    <div class="container-fluid px-4">
+      <!-- Logo -->
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <div class="logo-box">
+          <span>NF</span>
+        </div>
+        <span class="brand-text">NF<span class="brand-accent">Academy</span></span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <i class="bi bi-list text-white fs-4"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-1">
+          <li class="nav-item">
+            <a class="nav-link nav-pill active" href="index.html">
+              <i class="bi bi-house-fill me-1"></i>Home
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-pill" href="study.html">
+              <i class="bi bi-journal-bookmark-fill me-1"></i>MyStudy
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-pill" href="gallery.html">
+              <i class="bi bi-images me-1"></i>Gallery
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-pill" href="datatables.html">
+              <i class="bi bi-table me-1"></i>Datatable
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-pill nav-login" href="login.html">
+              <i class="bi bi-person-circle me-1"></i>Login
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ======= HEADER / CAROUSEL ======= -->
+  <header>
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+      </div>
+      <div class="carousel-inner">
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <div class="carousel-slide slide-1">
+            <div class="slide-overlay"></div>
+            <div class="carousel-caption text-start">
+              <p class="slide-tag">👋 Welcome to My Portfolio</p>
+              <h1 class="slide-title">Firdaus Nur H</h1>
+              <p class="slide-sub">Web Developer & UI/UX Designer</p>
+              <a href="study.html" class="btn btn-slide">Lihat Riwayat Studi <i class="bi bi-arrow-right ms-1"></i></a>
+            </div>
+          </div>
+        </div>
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+          <div class="carousel-slide slide-2">
+            <div class="slide-overlay"></div>
+            <div class="carousel-caption text-start">
+              <p class="slide-tag">🎓 Pendidikan</p>
+              <h1 class="slide-title">Sistem Informasi</h1>
+              <p class="slide-sub">Universitas Trunodjoyo Madura</p>
+              <a href="study.html" class="btn btn-slide">Selengkapnya <i class="bi bi-arrow-right ms-1"></i></a>
+            </div>
+          </div>
+        </div>
+        <!-- Slide 3 -->
+        <div class="carousel-item">
+          <div class="carousel-slide slide-3">
+            <div class="slide-overlay"></div>
+            <div class="carousel-caption text-start">
+              <p class="slide-tag">🖼️ Karya & Proyek</p>
+              <h1 class="slide-title">Portfolio Gallery</h1>
+              <p class="slide-sub">Kumpulan proyek terbaik saya</p>
+              <a href="gallery.html" class="btn btn-slide">Lihat Gallery <i class="bi bi-arrow-right ms-1"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ======= MAIN AREA ======= -->
+  <div class="container-fluid px-4 py-4">
+    <div class="row g-4">
+
+      <!-- SIDEBAR / CONTENT (kiri) -->
+      <div class="col-12 col-lg-3">
+        <div class="sidebar-card">
+          <div class="sidebar-header">
+            <i class="bi bi-link-45deg me-2"></i>Link Eksternal
+          </div>
+          <div class="sidebar-body">
+            <p class="sidebar-desc">Kunjungi website rekanan dan institusi pendidikan terpercaya:</p>
+            <ul class="ext-links">
+              <li>
+                <a href="https://nfacademy.id" target="_blank" class="ext-link">
+                  <span class="ext-icon"><i class="bi bi-mortarboard-fill"></i></span>
+                  <span>nfacademy.id</span>
+                  <i class="bi bi-box-arrow-up-right ms-auto"></i>
+                </a>
+              </li>
+              <li>
+                <a href="https://nurulfikri.ac.id" target="_blank" class="ext-link">
+                  <span class="ext-icon"><i class="bi bi-bank2"></i></span>
+                  <span>nurulfikri.ac.id</span>
+                  <i class="bi bi-box-arrow-up-right ms-auto"></i>
+                </a>
+              </li>
+              <li>
+                <a href="https://ui.ac.id" target="_blank" class="ext-link">
+                  <span class="ext-icon"><i class="bi bi-building-fill"></i></span>
+                  <span>ui.ac.id</span>
+                  <i class="bi bi-box-arrow-up-right ms-auto"></i>
+                </a>
+              </li>
+              <li>
+                <a href="https://kemdikbud.go.id" target="_blank" class="ext-link">
+                  <span class="ext-icon"><i class="bi bi-globe-americas"></i></span>
+                  <span>kemdikbud.go.id</span>
+                  <i class="bi bi-box-arrow-up-right ms-auto"></i>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com" target="_blank" class="ext-link">
+                  <span class="ext-icon"><i class="bi bi-github"></i></span>
+                  <span>github.com</span>
+                  <i class="bi bi-box-arrow-up-right ms-auto"></i>
+                </a>
+              </li>
+              <li>
+                <a href="https://freecodecamp.org" target="_blank" class="ext-link">
+                  <span class="ext-icon"><i class="bi bi-code-slash"></i></span>
+                  <span>freecodecamp.org</span>
+                  <i class="bi bi-box-arrow-up-right ms-auto"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- MAIN CONTENT (kanan) -->
+      <div class="col-12 col-lg-9">
+        <div class="main-card">
+          <div class="main-card-header">
+            <i class="bi bi-person-fill me-2"></i>Personal Profile
+          </div>
+          <div class="main-card-body">
+            <div class="row g-4 align-items-center">
+              <div class="col-12 col-md-4 text-center">
+                <div class="profile-avatar">FNH</div>
+                <h3 class="profile-name mt-3">Firdaus Nur H</h3>
+                <span class="profile-badge">Web Developer</span>
+              </div>
+              <div class="col-12 col-md-8">
+                <div class="profile-info">
+                  <h4 class="section-label">Tentang Saya</h4>
+                  <p class="profile-bio">
+                    Halo! Saya Firdaus Nur Hidayatullah, mahasiswa Sistem Informasi Universitas Trunodjoyo Madura angkatan 2023.
+                    Saya memiliki passion di bidang pengembangan web dan desain UI/UX. Saya aktif mengikuti
+                    berbagai kegiatan organisasi dan lomba pemrograman tingkat nasional.
+                  </p>
+                  <div class="row g-3 mt-1">
+                    <div class="col-6">
+                      <div class="info-item">
+                        <i class="bi bi-geo-alt-fill text-accent"></i>
+                        <span>Surabaya Indonesia</span>
+                      </div>
+                      <div class="info-item mt-2">
+                        <i class="bi bi-envelope-fill text-accent"></i>
+                        <span>firdausnrhdytllh@email.com</span>
+                      </div>
+                    </div>
+                    <div class="col-6">
+                      <div class="info-item">
+                        <i class="bi bi-telephone-fill text-accent"></i>
+                        <span>+62 812-3456-7890</span>
+                      </div>
+                      <div class="info-item mt-2">
+                        <i class="bi bi-globe text-accent"></i>
+                        <span>firdausnrhdytllh.dev</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-4">
+                  <h4 class="section-label">Keahlian</h4>
+                  <div class="d-flex flex-wrap gap-2">
+                    <span class="skill-pill">HTML5</span>
+                    <span class="skill-pill">CSS3</span>
+                    <span class="skill-pill">JavaScript</span>
+                    <span class="skill-pill">Bootstrap</span>
+                    <span class="skill-pill">React</span>
+                    <span class="skill-pill">PHP</span>
+                    <span class="skill-pill">MySQL</span>
+                    <span class="skill-pill">Figma</span>
+                    <span class="skill-pill">Git</span>
+                  </div>
+                </div>
+
+                <div class="mt-4 d-flex gap-3">
+                  <a href="study.html" class="btn btn-main">
+                    <i class="bi bi-journal-bookmark me-1"></i>Riwayat Studi
+                  </a>
+                  <a href="gallery.html" class="btn btn-outline-main">
+                    <i class="bi bi-images me-1"></i>Gallery
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ======= FOOTER ======= -->
+  <footer class="site-footer mt-4">
+    <div class="container-fluid px-4">
+      <div class="row g-4 py-4">
+        <div class="col-12 col-md-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <div class="logo-box sm">NF</div>
+            <span class="brand-text">NF<span class="brand-accent">Academy</span></span>
+          </div>
+          <p class="footer-bio">
+            Portofolio pribadi Firdaus Nur Hidayatullah — Mahasiswa Sistem Informasi yang bersemangat dalam dunia pengembangan web dan teknologi digital.
+          </p>
+        </div>
+        <div class="col-6 col-md-2">
+          <h6 class="footer-heading">Halaman</h6>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="study.html">MyStudy</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="datatables.html">Datatable</a></li>
+            <li><a href="login.html">Login</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3">
+          <h6 class="footer-heading">Kontak</h6>
+          <ul class="footer-links">
+            <li><i class="bi bi-envelope me-2"></i>firdausnrhdytllh@email.com</li>
+            <li><i class="bi bi-telephone me-2"></i>+62 812-3456-7890</li>
+            <li><i class="bi bi-geo-alt me-2"></i>Surabaya, Indonesia</li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-3">
+          <h6 class="footer-heading">Ikuti Saya</h6>
+          <div class="d-flex gap-2 flex-wrap">
+            <a href="#" class="social-btn"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-btn"><i class="bi bi-github"></i></a>
+            <a href="#" class="social-btn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="social-btn"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-btn"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Firdaus Nur Hidayatullah. Dibuat dengan <i class="bi bi-heart-fill text-danger"></i> menggunakan Bootstrap 5.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

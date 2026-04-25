@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MyStudy — Riwayat Pendidikan</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg sticky-top" id="mainNav">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <div class="logo-box"><span>NF</span></div>
+        <span class="brand-text">NF<span class="brand-accent">Academy</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <i class="bi bi-list text-white fs-4"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-1">
+          <li class="nav-item"><a class="nav-link nav-pill" href="index.html"><i class="bi bi-house-fill me-1"></i>Home</a></li>
+          <li class="nav-item"><a class="nav-link nav-pill active" href="study.html"><i class="bi bi-journal-bookmark-fill me-1"></i>MyStudy</a></li>
+          <li class="nav-item"><a class="nav-link nav-pill" href="gallery.html"><i class="bi bi-images me-1"></i>Gallery</a></li>
+          <li class="nav-item"><a class="nav-link nav-pill" href="datatables.html"><i class="bi bi-table me-1"></i>Datatable</a></li>
+          <li class="nav-item"><a class="nav-link nav-pill nav-login" href="login.html"><i class="bi bi-person-circle me-1"></i>Login</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <div style="background: linear-gradient(135deg,#0f172a,#1e3a5f); padding: 48px 0 32px;">
+    <div class="container-fluid px-4">
+      <h1 style="font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;color:#fff;">
+        <i class="bi bi-journal-bookmark-fill me-2" style="color:#f97316;"></i>Riwayat Pendidikan
+      </h1>
+      <p style="color:#94a3b8;margin-top:6px;">Perjalanan akademik saya dari SD hingga Perguruan Tinggi</p>
+    </div>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="container-fluid px-4 py-4">
+    <div class="row g-4">
+
+      <!-- SIDEBAR -->
+      <div class="col-12 col-lg-3">
+        <div class="sidebar-card">
+          <div class="sidebar-header"><i class="bi bi-link-45deg me-2"></i>Link Eksternal</div>
+          <div class="sidebar-body">
+            <ul class="ext-links">
+              <li><a href="https://nfacademy.id" target="_blank" class="ext-link"><span class="ext-icon"><i class="bi bi-mortarboard-fill"></i></span><span>nfacademy.id</span><i class="bi bi-box-arrow-up-right ms-auto"></i></a></li>
+              <li><a href="https://nurulfikri.ac.id" target="_blank" class="ext-link"><span class="ext-icon"><i class="bi bi-bank2"></i></span><span>nurulfikri.ac.id</span><i class="bi bi-box-arrow-up-right ms-auto"></i></a></li>
+              <li><a href="https://ui.ac.id" target="_blank" class="ext-link"><span class="ext-icon"><i class="bi bi-building-fill"></i></span><span>ui.ac.id</span><i class="bi bi-box-arrow-up-right ms-auto"></i></a></li>
+              <li><a href="https://kemdikbud.go.id" target="_blank" class="ext-link"><span class="ext-icon"><i class="bi bi-globe-americas"></i></span><span>kemdikbud.go.id</span><i class="bi bi-box-arrow-up-right ms-auto"></i></a></li>
+              <li><a href="https://github.com" target="_blank" class="ext-link"><span class="ext-icon"><i class="bi bi-github"></i></span><span>github.com</span><i class="bi bi-box-arrow-up-right ms-auto"></i></a></li>
+              <li><a href="https://freecodecamp.org" target="_blank" class="ext-link"><span class="ext-icon"><i class="bi bi-code-slash"></i></span><span>freecodecamp.org</span><i class="bi bi-box-arrow-up-right ms-auto"></i></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- MAIN CONTENT -->
+      <div class="col-12 col-lg-9">
+        <div class="page-card">
+          <div class="page-card-header">
+            <i class="bi bi-mortarboard-fill"></i> Riwayat Pendidikan Formal
+          </div>
+          <div class="page-card-body">
+
+            <!-- Timeline -->
+            <div class="timeline">
+              <div class="tl-item">
+                <div class="tl-year">2023 — Sekarang</div>
+                <div class="tl-title">S1 Sistem Informasi</div>
+                <div class="tl-place">Universitas Trunodjoyo Madura</div>
+                <p class="tl-desc">Fokus pada pengembangan perangkat lunak, desain sistem, dan kecerdasan buatan. IPK: 3.82/4.00. Aktif di Himpunan Mahasiswa Informatika dan Tim Robotika Kampus.</p>
+              </div>
+              <div class="tl-item">
+                <div class="tl-year">2018 — 2021</div>
+                <div class="tl-title">SMA Negeri 1 Jakarta</div>
+                <div class="tl-place">Jakarta Pusat</div>
+                <p class="tl-desc">Jurusan IPA. Nilai rata-rata 92.5. Juara 2 Olimpiade Sains bidang Komputer tingkat provinsi. Aktif dalam ekstrakulikuler Programming Club.</p>
+              </div>
+              <div class="tl-item">
+                <div class="tl-year">2015 — 2018</div>
+                <div class="tl-title">SMP Negeri 5 Jakarta</div>
+                <div class="tl-place">Jakarta Selatan</div>
+                <p class="tl-desc">Predikat sangat memuaskan. Aktif dalam OSIS sebagai ketua bidang akademik dan tim robotika sekolah yang meraih juara 1 lomba robot se-Jakarta.</p>
+              </div>
+              <div class="tl-item">
+                <div class="tl-year">2009 — 2015</div>
+                <div class="tl-title">SD Negeri Kebayoran Baru 01</div>
+                <div class="tl-place">Jakarta Selatan</div>
+                <p class="tl-desc">Lulus dengan nilai ujian nasional tertinggi di sekolah. Mendapatkan beasiswa masuk SMP unggulan dari Dinas Pendidikan DKI Jakarta.</p>
+              </div>
+            </div>
+
+            <!-- Tabel Sertifikat -->
+            <hr class="my-4"/>
+            <h5 class="section-label mb-3">Sertifikat & Penghargaan</h5>
+            <div class="table-responsive">
+              <table class="table table-hover align-middle">
+                <thead style="background:#0f172a;color:#fff;">
+                  <tr>
+                    <th>#</th>
+                    <th>Nama Sertifikat</th>
+                    <th>Penerbit</th>
+                    <th>Tahun</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>1</td><td>Google UX Design Professional</td><td>Google / Coursera</td><td>2023</td><td><span class="badge bg-success">Aktif</span></td></tr>
+                  <tr><td>2</td><td>Meta Front-End Developer</td><td>Meta / Coursera</td><td>2023</td><td><span class="badge bg-success">Aktif</span></td></tr>
+                  <tr><td>3</td><td>AWS Cloud Practitioner</td><td>Amazon Web Services</td><td>2022</td><td><span class="badge bg-success">Aktif</span></td></tr>
+                  <tr><td>4</td><td>Belajar React — Dicoding</td><td>Dicoding Indonesia</td><td>2022</td><td><span class="badge bg-success">Aktif</span></td></tr>
+                  <tr><td>5</td><td>Juara 2 OSK Komputer</td><td>Kemendikbud</td><td>2020</td><td><span class="badge bg-warning text-dark">Penghargaan</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer mt-4">
+    <div class="container-fluid px-4">
+      <div class="row g-4 py-4">
+        <div class="col-12 col-md-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <div class="logo-box sm">NF</div>
+            <span class="brand-text">NF<span class="brand-accent">Academy</span></span>
+          </div>
+          <p class="footer-bio">Portofolio Firdaus Nur H — Mahasiswa Sistem Informasi Universitas Trunodjoyo Madura.</p>
+        </div>
+        <div class="col-6 col-md-2">
+          <h6 class="footer-heading">Halaman</h6>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="study.html">MyStudy</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="datatables.html">Datatable</a></li>
+            <li><a href="login.html">Login</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3">
+          <h6 class="footer-heading">Kontak</h6>
+          <ul class="footer-links">
+            <li><i class="bi bi-envelope me-2"></i>firdausnrhdytllh@email.com</li>
+            <li><i class="bi bi-telephone me-2"></i>+62 812-3456-7890</li>
+            <li><i class="bi bi-geo-alt me-2"></i>Surabaya, Indonesia</li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-3">
+          <h6 class="footer-heading">Ikuti Saya</h6>
+          <div class="d-flex gap-2 flex-wrap">
+            <a href="#" class="social-btn"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-btn"><i class="bi bi-github"></i></a>
+            <a href="#" class="social-btn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="social-btn"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-btn"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Firdaus Nur Hidayatullah. Dibuat dengan <i class="bi bi-heart-fill text-danger"></i> menggunakan Bootstrap 5.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

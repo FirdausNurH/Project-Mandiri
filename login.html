@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login — Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg sticky-top" id="mainNav">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <div class="logo-box"><span>NF</span></div>
+        <span class="brand-text">NF<span class="brand-accent">Academy</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <i class="bi bi-list text-white fs-4"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-1">
+          <li class="nav-item"><a class="nav-link nav-pill" href="index.html"><i class="bi bi-house-fill me-1"></i>Home</a></li>
+          <li class="nav-item"><a class="nav-link nav-pill" href="study.html"><i class="bi bi-journal-bookmark-fill me-1"></i>MyStudy</a></li>
+          <li class="nav-item"><a class="nav-link nav-pill" href="gallery.html"><i class="bi bi-images me-1"></i>Gallery</a></li>
+          <li class="nav-item"><a class="nav-link nav-pill" href="datatables.html"><i class="bi bi-table me-1"></i>Datatable</a></li>
+          <li class="nav-item"><a class="nav-link nav-pill nav-login active" href="login.html"><i class="bi bi-person-circle me-1"></i>Login</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div style="background: linear-gradient(135deg,#0f172a,#1e3a5f); padding: 48px 0 32px;">
+    <div class="container-fluid px-4">
+      <h1 style="font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;color:#fff;">
+        <i class="bi bi-person-circle me-2" style="color:#f97316;"></i>Login Akun
+      </h1>
+      <p style="color:#94a3b8;margin-top:6px;">Masuk ke akun portofolio Anda</p>
+    </div>
+  </div>
+
+  <div class="container-fluid px-4 py-4">
+    <div class="row g-4">
+      <div class="col-12 col-lg-3">
+        <div class="sidebar-card">
+          <div class="sidebar-header"><i class="bi bi-link-45deg me-2"></i>Link Eksternal</div>
+          <div class="sidebar-body">
+            <ul class="ext-links">
+              <li><a href="https://nfacademy.id" target="_blank" class="ext-link"><span class="ext-icon"><i class="bi bi-mortarboard-fill"></i></span><span>nfacademy.id</span><i class="bi bi-box-arrow-up-right ms-auto"></i></a></li>
+              <li><a href="https://nurulfikri.ac.id" target="_blank" class="ext-link"><span class="ext-icon"><i class="bi bi-bank2"></i></span><span>nurulfikri.ac.id</span><i class="bi bi-box-arrow-up-right ms-auto"></i></a></li>
+              <li><a href="https://ui.ac.id" target="_blank" class="ext-link"><span class="ext-icon"><i class="bi bi-building-fill"></i></span><span>ui.ac.id</span><i class="bi bi-box-arrow-up-right ms-auto"></i></a></li>
+              <li><a href="https://kemdikbud.go.id" target="_blank" class="ext-link"><span class="ext-icon"><i class="bi bi-globe-americas"></i></span><span>kemdikbud.go.id</span><i class="bi bi-box-arrow-up-right ms-auto"></i></a></li>
+              <li><a href="https://github.com" target="_blank" class="ext-link"><span class="ext-icon"><i class="bi bi-github"></i></span><span>github.com</span><i class="bi bi-box-arrow-up-right ms-auto"></i></a></li>
+              <li><a href="https://freecodecamp.org" target="_blank" class="ext-link"><span class="ext-icon"><i class="bi bi-code-slash"></i></span><span>freecodecamp.org</span><i class="bi bi-box-arrow-up-right ms-auto"></i></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-lg-9">
+        <div class="page-card">
+          <div class="page-card-header"><i class="bi bi-shield-lock-fill"></i> Form Login</div>
+          <div class="page-card-body">
+            <div class="login-wrapper">
+              <div class="text-center mb-4">
+                <div class="profile-avatar mx-auto mb-3" style="width:80px;height:80px;font-size:1.5rem;">
+                  <i class="bi bi-person-fill"></i>
+                </div>
+                <h4 style="font-family:'Syne',sans-serif;font-weight:700;">Selamat Datang!</h4>
+                <p style="color:#64748b;font-size:0.9rem;">Masuk untuk melanjutkan ke portofolio Anda</p>
+              </div>
+
+              <div id="alertBox" class="alert alert-success d-none" role="alert">
+                <i class="bi bi-check-circle-fill me-2"></i>Login berhasil! Selamat datang.
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label fw-600" style="font-size:0.88rem;color:#0f172a;font-weight:600;">
+                  <i class="bi bi-envelope me-1" style="color:#f97316;"></i>Email / Username
+                </label>
+                <input type="email" class="form-control" id="emailInput" placeholder="budi@email.com"/>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label fw-600" style="font-size:0.88rem;color:#0f172a;font-weight:600;">
+                  <i class="bi bi-lock-fill me-1" style="color:#f97316;"></i>Password
+                </label>
+                <div class="input-group">
+                  <input type="password" class="form-control" id="passInput" placeholder="Masukkan password"/>
+                  <button class="btn" style="border:2px solid #e2e8f0;border-left:none;" type="button" id="togglePass">
+                    <i class="bi bi-eye" id="eyeIcon"></i>
+                  </button>
+                </div>
+              </div>
+
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="rememberMe"/>
+                  <label class="form-check-label" for="rememberMe" style="font-size:0.88rem;">Ingat saya</label>
+                </div>
+                <a href="#" style="font-size:0.88rem;color:#f97316;text-decoration:none;">Lupa password?</a>
+              </div>
+
+              <button class="btn btn-main w-100 py-2" onclick="handleLogin()">
+                <i class="bi bi-box-arrow-in-right me-2"></i>Masuk
+              </button>
+
+              <hr class="my-4"/>
+
+              <div class="text-center" style="font-size:0.88rem;color:#64748b;">
+                Belum punya akun? <a href="#" style="color:#f97316;font-weight:600;text-decoration:none;">Daftar sekarang</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer mt-4">
+    <div class="container-fluid px-4">
+      <div class="row g-4 py-4">
+        <div class="col-12 col-md-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <div class="logo-box sm">NF</div>
+            <span class="brand-text">NF<span class="brand-accent">Academy</span></span>
+          </div>
+          <p class="footer-bio">Portofolio Firdaus Nur Hidayatullah — Mahasiswa Sistem Informasi Universitas Trunodjoyo Madura.</p>
+        </div>
+        <div class="col-6 col-md-2">
+          <h6 class="footer-heading">Halaman</h6>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="study.html">MyStudy</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="datatables.html">Datatable</a></li>
+            <li><a href="login.html">Login</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3">
+          <h6 class="footer-heading">Kontak</h6>
+          <ul class="footer-links">
+            <li><i class="bi bi-envelope me-2"></i>firdausnrhdytllh@email.com</li>
+            <li><i class="bi bi-telephone me-2"></i>+62 812-3456-7890</li>
+            <li><i class="bi bi-geo-alt me-2"></i>Surabaya, Indonesia</li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-3">
+          <h6 class="footer-heading">Ikuti Saya</h6>
+          <div class="d-flex gap-2 flex-wrap">
+            <a href="#" class="social-btn"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-btn"><i class="bi bi-github"></i></a>
+            <a href="#" class="social-btn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="social-btn"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-btn"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Firdaus Nur Hidayatullah. Dibuat dengan <i class="bi bi-heart-fill text-danger"></i> menggunakan Bootstrap 5.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById('togglePass').addEventListener('click', function () {
+      const pass = document.getElementById('passInput');
+      const icon = document.getElementById('eyeIcon');
+      if (pass.type === 'password') {
+        pass.type = 'text';
+        icon.classList.replace('bi-eye', 'bi-eye-slash');
+      } else {
+        pass.type = 'password';
+        icon.classList.replace('bi-eye-slash', 'bi-eye');
+      }
+    });
+
+    function handleLogin() {
+      const email = document.getElementById('emailInput').value;
+      const pass = document.getElementById('passInput').value;
+      const alert = document.getElementById('alertBox');
+      if (email && pass) {
+        alert.classList.remove('d-none');
+        setTimeout(() => alert.classList.add('d-none'), 3000);
+      }
+    }
+  </script>
+</body>
+</html>
