@@ -3,326 +3,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kalkulator Luas Bangun Datar</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            padding: 20px;
-        }
-
-        .container {
-            background: white;
-            border-radius: 15px;
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
-            padding: 40px;
-            max-width: 800px;
-            width: 100%;
-        }
-
-        h1 {
-            text-align: center;
-            color: #333;
-            margin-bottom: 40px;
-            font-size: 28px;
-        }
-
-        .shape-section {
-            margin-bottom: 30px;
-            padding: 20px;
-            background: #f8f9fa;
-            border-radius: 10px;
-            border-left: 4px solid #667eea;
-        }
-
-        .shape-section h2 {
-            color: #667eea;
-            font-size: 20px;
-            margin-bottom: 15px;
-        }
-
-        .input-group {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 15px;
-            margin-bottom: 15px;
-        }
-
-        label {
-            display: block;
-            font-weight: 600;
-            color: #555;
-            margin-bottom: 5px;
-            font-size: 14px;
-        }
-
-        input[type="number"] {
-            width: 100%;
-            padding: 10px 12px;
-            border: 2px solid #ddd;
-            border-radius: 5px;
-            font-size: 14px;
-            transition: border-color 0.3s;
-        }
-
-        input[type="number"]:focus {
-            outline: none;
-            border-color: #667eea;
-        }
-
-        button {
-            background: #667eea;
-            color: white;
-            border: none;
-            padding: 12px 25px;
-            border-radius: 5px;
-            font-size: 14px;
-            font-weight: 600;
-            cursor: pointer;
-            transition: background 0.3s;
-            width: 100%;
-        }
-
-        button:hover {
-            background: #5568d3;
-        }
-
-        .result {
-            margin-top: 15px;
-            padding: 15px;
-            background: white;
-            border-radius: 5px;
-            display: none;
-        }
-
-        .result.show {
-            display: block;
-            border-left: 4px solid #28a745;
-        }
-
-        .result p {
-            color: #555;
-            font-size: 14px;
-            margin-bottom: 5px;
-        }
-
-        .result .value {
-            font-size: 20px;
-            font-weight: bold;
-            color: #28a745;
-            margin-top: 10px;
-        }
-
-        @media (max-width: 600px) {
-            .input-group {
-                grid-template-columns: 1fr;
-            }
-
-            .container {
-                padding: 20px;
-            }
-
-            h1 {
-                font-size: 22px;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
+    <title>Data Pegawai</title>
+    
 </head>
 <body>
-    <div class="container">
-        <h1>📐 Kalkulator Luas Bangun Datar</h1>
 
-        <!-- Bagian Persegi Panjang -->
-        <div class="shape-section">
-            <h2>📦 Persegi Panjang</h2>
-            <div class="input-group">
-                <div>
-                    <label for="panjang">Panjang (cm):</label>
-                    <input type="number" id="panjang" placeholder="Masukkan panjang" value="10">
-                </div>
-                <div>
-                    <label for="lebar">Lebar (cm):</label>
-                    <input type="number" id="lebar" placeholder="Masukkan lebar" value="5">
-                </div>
-            </div>
-            <button onclick="hitungLuasPersegiPanjang()">Hitung Luas</button>
-            <div id="hasilPersegiPanjang" class="result">
-                <p><strong>Rumus:</strong> Luas = Panjang × Lebar</p>
-                <div class="value" id="nilaiPersegiPanjang"></div>
-            </div>
-        </div>
+    <h2 style="text-align:center;">Data Pegawai</h2>
 
-        <!-- Bagian Bujur Sangkar (Persegi) -->
-        <div class="shape-section">
-            <h2>⬜ Bujur Sangkar (Persegi)</h2>
-            <div class="input-group">
-                <div>
-                    <label for="sisi">Sisi (cm):</label>
-                    <input type="number" id="sisi" placeholder="Masukkan panjang sisi" value="7">
-                </div>
-            </div>
-            <button onclick="hitungLuasBujurSangkar()">Hitung Luas</button>
-            <div id="hasilBujurSangkar" class="result">
-                <p><strong>Rumus:</strong> Luas = Sisi × Sisi (Sisi²)</p>
-                <div class="value" id="nilaiBujurSangkar"></div>
-            </div>
-        </div>
-
-        <!-- Bagian Segitiga -->
-        <div class="shape-section">
-            <h2>🔺 Segitiga</h2>
-            <div class="input-group">
-                <div>
-                    <label for="alas">Alas (cm):</label>
-                    <input type="number" id="alas" placeholder="Masukkan alas" value="8">
-                </div>
-                <div>
-                    <label for="tinggi">Tinggi (cm):</label>
-                    <input type="number" id="tinggi" placeholder="Masukkan tinggi" value="6">
-                </div>
-            </div>
-            <button onclick="hitungLuasSegitiga()">Hitung Luas</button>
-            <div id="hasilSegitiga" class="result">
-                <p><strong>Rumus:</strong> Luas = (Alas × Tinggi) ÷ 2</p>
-                <div class="value" id="nilaiSegitiga"></div>
-            </div>
-        </div>
-    </div>
+    <table>
+        <thead>
+            <tr>
+                <th>Nama Pegawai</th>
+                <th>Umur</th>
+                <th>Jabatan</th>
+                <th>Status</th>
+                <th>Gaji Pokok</th>
+                <th>Tunjangan Jabatan</th>
+                <th>BPJS</th>
+                <th>Tunjangan Keluarga</th>
+                <th>Total Gaji</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td id="namaPegawai"></td>
+                <td id="umur"></td>
+                <td id="jabatan"></td>
+                <td id="status"></td>
+                <td id="gajiPokok"></td>
+                <td id="tunjanganJabatan"></td>
+                <td id="bpjs"></td>
+                <td id="tunjanganKeluarga"></td>
+                <td id="totalGaji"></td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="8">Total Gaji Pegawai</td>
+                <td id="totalGajiFooter"></td>
+            </tr>
+        </tfoot>
+    </table>
 
     <script>
-        /**
-         * Fungsi untuk menghitung luas persegi panjang
-         * Parameter: panjang dan lebar (diambil dari input HTML)
-         * Rumus: Luas = panjang × lebar
-         * Variabel yang digunakan: panjang, lebar, luas
-         * Operator yang digunakan: * (perkalian)
-         */
-        function hitungLuasPersegiPanjang() {
-            // Mendapatkan nilai panjang dari input dengan ID 'panjang'
-            const panjang = parseFloat(document.getElementById('panjang').value);
-            
-            // Mendapatkan nilai lebar dari input dengan ID 'lebar'
-            const lebar = parseFloat(document.getElementById('lebar').value);
+        // Data Pegawai
+        let namaPegawai = "Dodi Prayodi";
+        let umur = 25;
+        let jabatan = "Manajer";
+        let status = "Menikah";
 
-            // Validasi input - pastikan nilai lebih dari 0
-            if (panjang <= 0 || lebar <= 0) {
-                alert('Panjang dan lebar harus lebih dari 0!');
-                return;
-            }
-
-            // Operator perkalian (*) untuk menghitung luas
-            const luas = panjang * lebar;
-
-            // Menampilkan hasil dengan 2 desimal
-            tampilkanHasil('hasilPersegiPanjang', 'nilaiPersegiPanjang', 
-                          `Luas = ${panjang} × ${lebar} = <strong>${luas.toFixed(2)} cm²</strong>`);
+        // Gaji Pokok berdasarkan Jabatan
+        let gajiPokok = 0;
+        if (jabatan === "Manajer") {
+            gajiPokok = 15000000;
+        } else if (jabatan === "Asisten Manajer") {
+            gajiPokok = 10000000;
+        } else if (jabatan === "Staff") {
+            gajiPokok = 5000000;
         }
 
-        /**
-         * Fungsi untuk menghitung luas bujur sangkar (persegi)
-         * Parameter: sisi (diambil dari input HTML)
-         * Rumus: Luas = sisi × sisi (sisi²)
-         * Variabel yang digunakan: sisi, luas
-         * Operator yang digunakan: * (perkalian)
-         */
-        function hitungLuasBujurSangkar() {
-            // Mendapatkan nilai sisi dari input dengan ID 'sisi'
-            const sisi = parseFloat(document.getElementById('sisi').value);
+        // Tunjangan Jabatan (15% dari gaji pokok)
+        let tunjanganJabatan = gajiPokok * 0.15;
 
-            // Validasi input - pastikan nilai lebih dari 0
-            if (sisi <= 0) {
-                alert('Sisi harus lebih dari 0!');
-                return;
-            }
+        // BPJS (10% dari gaji pokok)
+        let bpjs = gajiPokok * 0.10;
 
-            // Operator perkalian (*) untuk menghitung luas (sisi × sisi)
-            const luas = sisi * sisi;
+        // Tunjangan Keluarga (20% jika sudah menikah)
+        let tunjanganKeluarga = (status === "Menikah") ? gajiPokok * 0.20 : 0;
 
-            // Menampilkan hasil dengan 2 desimal
-            tampilkanHasil('hasilBujurSangkar', 'nilaiBujurSangkar', 
-                          `Luas = ${sisi} × ${sisi} = <strong>${luas.toFixed(2)} cm²</strong>`);
-        }
+        // Total Gaji
+        let totalGaji = gajiPokok + tunjanganJabatan + bpjs + tunjanganKeluarga;
 
-        /**
-         * Fungsi untuk menghitung luas segitiga
-         * Parameter: alas dan tinggi (diambil dari input HTML)
-         * Rumus: Luas = (alas × tinggi) ÷ 2
-         * Variabel yang digunakan: alas, tinggi, luas
-         * Operator yang digunakan: * (perkalian) dan / (pembagian)
-         */
-        function hitungLuasSegitiga() {
-            // Mendapatkan nilai alas dari input dengan ID 'alas'
-            const alas = parseFloat(document.getElementById('alas').value);
-            
-            // Mendapatkan nilai tinggi dari input dengan ID 'tinggi'
-            const tinggi = parseFloat(document.getElementById('tinggi').value);
+        // Menampilkan Data pada Tabel
+        document.getElementById("namaPegawai").innerText = namaPegawai;
+        document.getElementById("umur").innerText = umur + " tahun";
+        document.getElementById("jabatan").innerText = jabatan;
+        document.getElementById("status").innerText = status;
+        document.getElementById("gajiPokok").innerText = "Rp " + gajiPokok.toLocaleString();
+        document.getElementById("tunjanganJabatan").innerText = "Rp " + tunjanganJabatan.toLocaleString();
+        document.getElementById("bpjs").innerText = "Rp " + bpjs.toLocaleString();
+        document.getElementById("tunjanganKeluarga").innerText = "Rp " + tunjanganKeluarga.toLocaleString();
+        document.getElementById("totalGaji").innerText = "Rp " + totalGaji.toLocaleString();
 
-            // Validasi input - pastikan nilai lebih dari 0
-            if (alas <= 0 || tinggi <= 0) {
-                alert('Alas dan tinggi harus lebih dari 0!');
-                return;
-            }
-
-            // Operator perkalian (*) dan pembagian (/) untuk menghitung luas
-            const luas = (alas * tinggi) / 2;
-
-            // Menampilkan hasil dengan 2 desimal
-            tampilkanHasil('hasilSegitiga', 'nilaiSegitiga', 
-                          `Luas = (${alas} × ${tinggi}) ÷ 2 = <strong>${luas.toFixed(2)} cm²</strong>`);
-        }
-
-        /**
-         * Fungsi helper untuk menampilkan hasil perhitungan
-         * Parameter:
-         *   - elementId: ID elemen kontainer hasil
-         *   - valueId: ID elemen untuk menampilkan nilai akhir
-         *   - hasilText: Teks hasil yang akan ditampilkan
-         * Fungsi ini membantu menghindari pengulangan kode
-         */
-        function tampilkanHasil(elementId, valueId, hasilText) {
-            // Mendapatkan elemen kontainer hasil
-            const hasilElement = document.getElementById(elementId);
-            
-            // Mendapatkan elemen untuk nilai
-            const nilaiElement = document.getElementById(valueId);
-
-            // Menetapkan konten HTML dengan hasil perhitungan
-            nilaiElement.innerHTML = hasilText;
-
-            // Menambahkan class 'show' untuk menampilkan elemen dengan efek
-            hasilElement.classList.add('show');
-        }
-
-        /**
-         * Event Listener untuk Enter key
-         * Memungkinkan user menekan Enter untuk menjalankan perhitungan
-         * Ini meningkatkan user experience
-         */
-        document.getElementById('panjang').addEventListener('keypress', function(e) {
-            if (e.key === 'Enter') hitungLuasPersegiPanjang();
-        });
-        document.getElementById('lebar').addEventListener('keypress', function(e) {
-            if (e.key === 'Enter') hitungLuasPersegiPanjang();
-        });
-        document.getElementById('sisi').addEventListener('keypress', function(e) {
-            if (e.key === 'Enter') hitungLuasBujurSangkar();
-        });
-        document.getElementById('alas').addEventListener('keypress', function(e) {
-            if (e.key === 'Enter') hitungLuasSegitiga();
-        });
-        document.getElementById('tinggi').addEventListener('keypress', function(e) {
-            if (e.key === 'Enter') hitungLuasSegitiga();
-        });
+        // Total Gaji pada Footer
+        document.getElementById("totalGajiFooter").innerText = "Rp " + totalGaji.toLocaleString();
     </script>
+
 </body>
 </html>
