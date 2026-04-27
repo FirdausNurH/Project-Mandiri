@@ -1,90 +1,108 @@
-/* Mengatur margin dan padding seluruh halaman */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+/* style.css */
 
-/* Mengatur background halaman */
+/* Global styles */
 body {
+    font-family: Arial, sans-serif;
     background-color: #f4f4f4;
-    font-family: 'Arial', sans-serif;
-}
-
-/* Judul */
-h2 {
-    text-align: center;
-    margin: 20px 0;
     color: #333;
-    font-size: 2rem;
+    margin: 0;
+    padding: 20px;
 }
 
-/* Mengatur Tampilan Tabel */
-table {
-    width: 80%;
-    margin: 40px auto;
-    border-collapse: collapse;
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
     background-color: #fff;
-    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
     border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
 }
 
-/* Mengatur tampilan header tabel */
-th {
-    background-color: #2c3e50;
-    color: white;
-    padding: 12px;
-    font-size: 1.1rem;
+/* Header */
+header {
     text-align: center;
-    border-top-left-radius: 8px;
-    border-top-right-radius: 8px;
+    margin-bottom: 20px;
 }
 
-/* Mengatur tampilan isi tabel */
-td {
+h1 {
+    font-size: 2.5rem;
+    color: #2c3e50;
+}
+
+/* Form styles */
+.form-section {
+    margin-bottom: 40px;
+}
+
+.form-section h2 {
+    font-size: 1.8rem;
+    color: #27ae60;
+    margin-bottom: 10px;
+}
+
+input[type="text"], input[type="number"], input[type="email"] {
+    width: 100%;
     padding: 12px;
-    text-align: center;
-    border-bottom: 1px solid #e1e1e1;
+    margin-bottom: 10px;
     font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+button {
+    padding: 12px 20px;
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+button:hover {
+    background-color: #27ae60;
+}
+
+/* Data list styles */
+.list-section {
+    margin-top: 40px;
+}
+
+.list-section h2 {
+    font-size: 1.8rem;
+    color: #8e44ad;
+    margin-bottom: 10px;
+}
+
+#dataList {
+    margin-top: 20px;
+}
+
+.user-item {
+    background-color: #ecf0f1;
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+.user-item h3 {
+    font-size: 1.4rem;
     color: #333;
 }
 
-/* Mengatur tampilan footer tabel */
-tfoot td {
-    background-color: #f1f1f1;
-    font-weight: bold;
-    font-size: 1.1rem;
-    text-align: center;
+.user-item p {
+    font-size: 1rem;
 }
 
-/* Efek hover pada baris tabel */
-tr:hover {
-    background-color: #ecf0f1;
+button {
+    background-color: #e74c3c;
+    padding: 5px 10px;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
 }
 
-/* Kolom Gaji Pokok, Tunjangan Jabatan, BPJS, dan Total Gaji - Menggunakan format Rupiah */
-td[id^="gaji"], td[id^="tunjangan"], td[id^="totalGaji"] {
-    color: #27ae60;
-    font-weight: bold;
-}
-
-/* Mengatur tampilan untuk nomor total gaji di footer */
-#totalGajiFooter {
-    color: #e74c3c;
-}
-
-/* Mengatur ukuran tabel agar lebih responsif di perangkat mobile */
-@media screen and (max-width: 768px) {
-    table {
-        width: 95%;
-    }
-
-    th, td {
-        font-size: 0.9rem;
-        padding: 10px;
-    }
-
-    h2 {
-        font-size: 1.5rem;
-    }
+button:hover {
+    background-color: #c0392b;
 }

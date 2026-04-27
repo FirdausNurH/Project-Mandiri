@@ -3,91 +3,60 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manajemen Data Pengguna</title>
     <link rel="stylesheet" href="style.css">
-    <title>Data Pegawai</title>
-    
 </head>
 <body>
 
-    <h2 style="text-align:center;">Data Pegawai</h2>
+    <div class="container">
+        <header>
+            <h1>Manajemen Data Pengguna</h1>
+        </header>
 
-    <table>
-        <thead>
-            <tr>
-                <th>Nama Pegawai</th>
-                <th>Umur</th>
-                <th>Jabatan</th>
-                <th>Status</th>
-                <th>Gaji Pokok</th>
-                <th>Tunjangan Jabatan</th>
-                <th>BPJS</th>
-                <th>Tunjangan Keluarga</th>
-                <th>Total Gaji</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td id="namaPegawai"></td>
-                <td id="umur"></td>
-                <td id="jabatan"></td>
-                <td id="status"></td>
-                <td id="gajiPokok"></td>
-                <td id="tunjanganJabatan"></td>
-                <td id="bpjs"></td>
-                <td id="tunjanganKeluarga"></td>
-                <td id="totalGaji"></td>
-            </tr>
-        </tbody>
-        <tfoot>
-            <tr>
-                <td colspan="8">Total Gaji Pegawai</td>
-                <td id="totalGajiFooter"></td>
-            </tr>
-        </tfoot>
-    </table>
+        <section class="form-section">
+            <h2>Tambah Data Pengguna</h2>
+            <form id="formAdd">
+                <input type="text" id="nama" placeholder="Nama" required>
+                <input type="number" id="umur" placeholder="Umur" required>
+                <input type="text" id="alamat" placeholder="Alamat" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <button type="submit">Tambah Data</button>
+            </form>
+        </section>
 
-    <script>
-        // Data Pegawai
-        let namaPegawai = "Dodi Prayodi";
-        let umur = 25;
-        let jabatan = "Manajer";
-        let status = "Menikah";
+        <section class="list-section">
+            <h2>Daftar Data Pengguna</h2>
+            <div id="dataList">
+                <!-- Data akan ditampilkan di sini -->
+            </div>
+        </section>
 
-        // Gaji Pokok berdasarkan Jabatan
-        let gajiPokok = 0;
-        if (jabatan === "Manajer") {
-            gajiPokok = 15000000;
-        } else if (jabatan === "Asisten Manajer") {
-            gajiPokok = 10000000;
-        } else if (jabatan === "Staff") {
-            gajiPokok = 5000000;
-        }
+        <button id="deleteBtn">Hapus Data Terakhir</button>
+    </div>
 
-        // Tunjangan Jabatan (15% dari gaji pokok)
-        let tunjanganJabatan = gajiPokok * 0.15;
+    <script type="module">
+        import { index, store, destroy } from './controller.js';
 
-        // BPJS (10% dari gaji pokok)
-        let bpjs = gajiPokok * 0.10;
+        // Tampilkan data pertama kali
+        index();
 
-        // Tunjangan Keluarga (20% jika sudah menikah)
-        let tunjanganKeluarga = (status === "Menikah") ? gajiPokok * 0.20 : 0;
+        // Event listener untuk menambah data
+        document.getElementById("formAdd").addEventListener("submit", function(e) {
+            e.preventDefault();
+            const nama = document.getElementById("nama").value;
+            const umur = parseInt(document.getElementById("umur").value);
+            const alamat = document.getElementById("alamat").value;
+            const email = document.getElementById("email").value;
+            
+            const newUser = { nama, umur, alamat, email };
+            store(newUser);  // Menambahkan data ke array dan menampilkan
+            document.getElementById("formAdd").reset();  // Reset form setelah submit
+        });
 
-        // Total Gaji
-        let totalGaji = gajiPokok + tunjanganJabatan + bpjs + tunjanganKeluarga;
-
-        // Menampilkan Data pada Tabel
-        document.getElementById("namaPegawai").innerText = namaPegawai;
-        document.getElementById("umur").innerText = umur + " tahun";
-        document.getElementById("jabatan").innerText = jabatan;
-        document.getElementById("status").innerText = status;
-        document.getElementById("gajiPokok").innerText = "Rp " + gajiPokok.toLocaleString();
-        document.getElementById("tunjanganJabatan").innerText = "Rp " + tunjanganJabatan.toLocaleString();
-        document.getElementById("bpjs").innerText = "Rp " + bpjs.toLocaleString();
-        document.getElementById("tunjanganKeluarga").innerText = "Rp " + tunjanganKeluarga.toLocaleString();
-        document.getElementById("totalGaji").innerText = "Rp " + totalGaji.toLocaleString();
-
-        // Total Gaji pada Footer
-        document.getElementById("totalGajiFooter").innerText = "Rp " + totalGaji.toLocaleString();
+        // Event listener untuk menghapus data terakhir
+        document.getElementById("deleteBtn").addEventListener("click", function() {
+            destroy(users.length - 1); // Menghapus data terakhir
+        });
     </script>
 
 </body>
